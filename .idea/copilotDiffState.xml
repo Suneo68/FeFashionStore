@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/autoimageslider/src/test/java/com/smarteist/autoimageslider/ExampleUnitTest.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/autoimageslider/src/test/java/com/smarteist/autoimageslider/ExampleUnitTest.java" />
+              <option name="originalContent" value="package com.smarteist.autoimageslider;&#10;&#10;import org.junit.Test;&#10;&#10;import static org.junit.Assert.*;&#10;&#10;/**&#10; * Example local unit test, which will execute on the development machine (host).&#10; *&#10; * @see &lt;a href=&quot;http://d.android.com/tools/testing&quot;&gt;Testing documentation&lt;/a&gt;&#10; */&#10;public class ExampleUnitTest {&#10;    @Test&#10;    public void addition_isCorrect() {&#10;        assertEquals(4, 2 + 2);&#10;    }&#10;}" />
+              <option name="updatedContent" value="package com.smarteist.autoimageslider;&#10;&#10;/**&#10; * Example local unit test, which will execute on the development machine (host).&#10; *&#10; * @see &lt;a href=&quot;http://d.android.com/tools/testing&quot;&gt;Testing documentation&lt;/a&gt;&#10; */&#10;public class ExampleUnitTest {&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
